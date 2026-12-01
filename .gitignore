@@ -1,2 +1,4 @@
-2026/input.txt
-2026/a.out
+*.out
+*.exe
+*.txt
+.gitignore
