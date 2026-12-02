@@ -4,7 +4,7 @@ typedef long long int ll;
 
 int main(){
     string s;
-    ifstream in("input.txt");
+    ifstream in("../input.txt");
     map<string,ll> m;
     while(getline(in,s)){
         m[s]++;
